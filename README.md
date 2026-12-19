@@ -1,4 +1,4 @@
-# 🟣 AlertAura - AI Safety Companion Web App
+# AlertAura - AI Safety Companion Web App
 
 ## 📌 Overview
 
